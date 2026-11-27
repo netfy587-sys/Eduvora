@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eduvora – Study Smarter: Proven Study Techniques, Time Planning and Note-Taking for Students</title>
+<meta name="description" content="Eduvora is an educational guide to effective studying: active recall, spaced repetition, note-taking, time planning and healthy study routines explained simply for students of any age.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+<style>
+:root{--navy:#14284b;--navy2:#1f3a6b;--gold:#d4a22a;--gold2:#f0c75a;--ivory:#fbf8f0;--paper:#fff;--ink:#1e2433;--mut:#5a6275;--line:#e4dfd0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Georgia','Times New Roman',serif;color:var(--ink);background:var(--ivory);line-height:1.8;font-size:18px}
+h1,h2,h3,nav,.btn,.eb,.num{font-family:'Gill Sans','Trebuchet MS','Segoe UI',Arial,sans-serif}
+a{color:var(--navy2)}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 26px}
+header{background:var(--navy);position:sticky;top:0;z-index:10;border-bottom:3px solid var(--gold)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:14px;padding-bottom:14px}
+.logo{font:800 26px 'Gill Sans','Trebuchet MS',Arial,sans-serif;color:#fff;text-decoration:none;letter-spacing:.3px}
+.logo b{color:var(--gold2)}
+nav a{color:#c9d4ea;text-decoration:none;margin-left:21px;font-size:14.5px}
+nav a:hover{color:#fff}
+.hero{position:relative;background:#233b66 url('https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1800&q=70') center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(14,29,56,.93) 45%,rgba(14,29,56,.4))}
+.hero .wrap{position:relative;padding-top:110px;padding-bottom:110px}
+.eb{display:inline-block;color:var(--gold2);letter-spacing:2.4px;text-transform:uppercase;font-size:13px;margin-bottom:18px;border-bottom:2px solid var(--gold);padding-bottom:4px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.12;color:#fff;max-width:760px;margin-bottom:20px}
+.hero p{max-width:600px;font-size:20px;color:#dbe4f5;margin-bottom:30px}
+.btn{display:inline-block;background:var(--gold);color:#201700;text-decoration:none;font-weight:700;padding:14px 30px;font-size:16px}
+.btn:hover{background:var(--gold2)}
+section{padding:78px 0}
+.paper{background:var(--paper)}
+.navy{background:var(--navy);color:#d3dcee}
+.navy h2,.navy h3{color:#fff}
+h2{font-size:clamp(27px,3.3vw,38px);line-height:1.2;color:var(--navy);margin-bottom:18px}
+h3{font-size:19.5px;color:var(--navy2);margin:4px 0 8px}
+.lead{max-width:800px;color:var(--mut);font-size:19.5px;margin-bottom:34px}
+p+p{margin-top:15px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.duo img{width:100%;height:420px;object-fit:cover;background:#cbd3e2;border:8px solid var(--paper);box-shadow:0 8px 28px rgba(20,40,75,.2)}
+.duo.rev img{order:-1}
+.tech{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tc{background:var(--paper);padding:28px 24px;border-top:5px solid var(--gold);box-shadow:0 3px 14px rgba(20,40,75,.09)}
+.tc .num{display:block;font-size:34px;font-weight:800;color:var(--gold);line-height:1;margin-bottom:8px}
+.tc p{font-size:16.2px;color:var(--mut);line-height:1.7}
+.week{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.wk{border:1px solid #3b5586;background:rgba(255,255,255,.06);padding:24px 20px}
+.wk p{font-size:15.8px;color:#c5d0e6;line-height:1.68}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.gal img{width:100%;height:220px;object-fit:cover;background:#cbd3e2}
+.hab{display:grid;grid-template-columns:repeat(2,1fr);gap:0 44px}
+.hb{padding:16px 0;border-bottom:1px solid var(--line);font-size:16.5px;color:var(--mut);line-height:1.7}
+.hb b{color:var(--navy)}
+.faq{max-width:880px;margin:0 auto}
+.faq details{background:var(--paper);border-left:5px solid var(--gold);padding:17px 22px;margin-bottom:13px;box-shadow:0 2px 9px rgba(20,40,75,.07)}
+.faq summary{cursor:pointer;font:700 17.5px 'Gill Sans','Trebuchet MS',Arial,sans-serif;color:var(--navy)}
+.faq p{margin-top:11px;color:var(--mut);font-size:16.3px}
+.disc{background:#fff6dc;border:1px solid #e8d49a;padding:28px 30px}
+.disc h2{font-size:23px;margin-bottom:10px}
+.disc p{font-size:15.8px;color:#4a4326;line-height:1.7}
+footer{background:#0d1a33;color:#aab6cf;padding:46px 0 30px;font-size:15px}
+footer a{color:#eaf0fb;margin-right:20px}
+footer p{margin-top:14px;max-width:900px;line-height:1.6}
+@media(max-width:960px){.duo,.tech,.week,.gal,.hab{grid-template-columns:1fr}.duo img{height:280px}.duo.rev img{order:0}section{padding:54px 0}nav a{margin:0 14px 0 0}.hero .wrap{padding-top:64px;padding-bottom:64px}.hero:before{background:rgba(14,29,56,.82)}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">Edu<b>vora</b></a>
+<nav><a href="#why">Why study skills</a><a href="#techniques">Techniques</a><a href="#notes">Notes</a><a href="#planner">Planning</a><a href="#habits">Habits</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="top">
+
+<div class="hero"><div class="wrap">
+<span class="eb">A Study Skills Guide</span>
+<h1>Eduvora: Study Smarter, Not Just Longer</h1>
+<p>Good grades rarely come from hours alone. Eduvora explains simple, research-informed study methods, from active recall to planning your week, in clear language for students, parents and lifelong learners.</p>
+<a class="btn" href="#why">Explore the Guide</a>
+</div></div>
+
+<section class="paper" id="why"><div class="wrap duo">
+<div>
+<h2>Why How You Study Matters</h2>
+<p>Many students spend hours rereading notes and highlighting textbooks, yet feel they have not remembered much. This is common. Rereading feels productive because the material starts to look familiar, but familiarity is not the same as knowing it.</p>
+<p>Learning research suggests that methods which make you work to retrieve information, spread practice over time and mix up topics often lead to stronger, longer-lasting memory. These methods can feel harder in the moment, which is exactly why they tend to help.</p>
+<p>Eduvora introduces these ideas in practical steps. They are general suggestions that you can adapt to your subjects, your age and your own schedule.</p>
+</div>
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=70" alt="A student writing notes at a desk" width="1000" height="420" loading="lazy">
+</div></section>
+
+<section id="techniques"><div class="wrap">
+<h2>Six Study Techniques Worth Trying</h2>
+<p class="lead">You do not need all of them at once. Start with one or two and see what works for you.</p>
+<div class="tech">
+<div class="tc"><span class="num">01</span><h3>Active Recall</h3><p>Close the book and try to write or say what you remember. Testing yourself, even with simple questions, strengthens memory more than rereading.</p></div>
+<div class="tc"><span class="num">02</span><h3>Spaced Repetition</h3><p>Review material at increasing intervals, such as after a day, a few days and a week, instead of cramming everything the night before.</p></div>
+<div class="tc"><span class="num">03</span><h3>Interleaving</h3><p>Mix different topics or problem types in one session rather than doing one type for hours. It helps you learn when to use each method.</p></div>
+<div class="tc"><span class="num">04</span><h3>Explain It Simply</h3><p>Teach the idea to a friend, a family member or an imaginary listener. Gaps in your explanation show what you still need to learn.</p></div>
+<div class="tc"><span class="num">05</span><h3>Practice Questions</h3><p>Work through past papers or exercises under realistic conditions. Mistakes become useful clues about what to review.</p></div>
+<div class="tc"><span class="num">06</span><h3>Short Focused Sessions</h3><p>Study in blocks of around 25 to 45 minutes with short breaks. Many people find this easier to sustain than marathon sessions.</p></div>
+</div></div></section>
+
+<section class="navy" id="notes"><div class="wrap duo rev">
+<img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1000&q=70" alt="Notebook and pens arranged on a study desk" width="1000" height="420" loading="lazy">
+<div>
+<h2>Taking Notes That Actually Help</h2>
+<p>Good notes are not a copy of everything the teacher says. They capture the main ideas in your own words so you can review and test yourself later.</p>
+<p><strong>Listen for structure.</strong> Headings, key terms and examples show how a topic fits together. <strong>Use your own words.</strong> Rewriting an idea forces you to understand it. <strong>Leave space.</strong> Add questions, links between topics and summaries after class. <strong>Review within a day or two.</strong> A quick revisit helps notes stick and lets you fix unclear parts while they are fresh.</p>
+<p>Whether you prefer handwriting or typing, choose the method that keeps you thinking rather than just transcribing.</p>
+</div></div></section>
+
+<section class="paper" id="planner"><div class="wrap">
+<h2>Planning Your Study Week</h2>
+<p class="lead">A simple plan reduces last-minute stress. Adjust the details to your timetable.</p>
+<div class="week" style="color:var(--ink)">
+<div class="wk" style="background:#f3efe1;border-color:var(--line)"><h3>1. List Everything</h3><p style="color:var(--mut)">Write down deadlines, tests and tasks for the week so nothing surprises you.</p></div>
+<div class="wk" style="background:#f3efe1;border-color:var(--line)"><h3>2. Prioritise</h3><p style="color:var(--mut)">Decide which tasks are most urgent or difficult and place them when your energy is highest.</p></div>
+<div class="wk" style="background:#f3efe1;border-color:var(--line)"><h3>3. Block Time</h3><p style="color:var(--mut)">Give each task a realistic slot in your calendar, with breaks and some spare time.</p></div>
+<div class="wk" style="background:#f3efe1;border-color:var(--line)"><h3>4. Review Weekly</h3><p style="color:var(--mut)">At the end of the week, note what worked, what did not and adjust next week's plan.</p></div>
+</div>
+<div class="gal">
+<img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=70" alt="A planner and laptop on a clean desk" width="800" height="220" loading="lazy">
+<img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="A stack of books ready for study" width="800" height="220" loading="lazy">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="Students studying together at a table" width="800" height="220" loading="lazy">
+</div></div></section>
+
+<section id="habits"><div class="wrap">
+<h2>Healthy Habits Around Studying</h2>
+<p class="lead">Your study environment and daily routine also shape how well you learn.</p>
+<div class="hab">
+<div class="hb"><b>Choose a steady spot.</b> A tidy, well-lit place with few distractions helps you settle into work quickly.</div>
+<div class="hb"><b>Put the phone away.</b> Notifications interrupt concentration. Silence them or place the phone out of reach during study blocks.</div>
+<div class="hb"><b>Take real breaks.</b> Stand up, stretch, drink water or step outside for a few minutes between sessions.</div>
+<div class="hb"><b>Keep a regular routine.</b> Consistent study times make it easier to start, even on days when motivation is low.</div>
+<div class="hb"><b>Study with others sometimes.</b> Discussing ideas with classmates can deepen understanding, as long as the group stays focused.</div>
+<div class="hb"><b>Ask for help early.</b> Teachers, tutors and classmates can clear up confusion before it grows.</div>
+</div></div></section>
+
+<section class="paper" id="faq"><div class="wrap faq">
+<h2 style="text-align:center">Frequently Asked Questions</h2>
+<details><summary>What is Eduvora?</summary><p>Eduvora is an informational website offering general guidance on study skills. It is not a school, tutoring service or exam provider.</p></details>
+<details><summary>How many hours should I study each day?</summary><p>It depends on your age, course and goals. Focus on the quality of study sessions and follow guidance from your teachers or institution.</p></details>
+<details><summary>Is cramming ever useful?</summary><p>It may help short-term recall, but knowledge gained this way often fades quickly. Spreading study over several days usually works better.</p></details>
+<details><summary>Do these methods work for every subject?</summary><p>Many apply broadly, but different subjects may benefit from different emphasis. Experiment and keep what helps.</p></details>
+<details><summary>What if I feel overwhelmed by studying?</summary><p>Break tasks into small steps and talk to a teacher, parent or counsellor. If stress feels unmanageable, seek support from a qualified professional.</p></details>
+<details><summary>Does Eduvora sell courses, tutoring or exam coaching?</summary><p>No. This page is an educational guide only and does not sell courses, services or products.</p></details>
+</div></section>
+
+<section><div class="wrap"><div class="disc" id="disclaimer"><h2>Disclaimer</h2>
+<p>The information on this page is provided for general educational and informational purposes only. Learning outcomes vary with the individual, subject, circumstances and effort, and Eduvora makes no guarantee of any grade, exam result, admission or qualification. Nothing here is professional educational, psychological, medical or career advice. Always follow the instructions of your teachers, school or institution, and seek qualified support for learning difficulties or wellbeing concerns. Images are used for illustration only. Any third-party names mentioned belong to their respective owners. You use this information at your own discretion and risk. Please also read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p></div></div></section>
+</main>
+<footer><div class="wrap"><strong style="color:#fff;font-size:20px">Eduvora</strong>
+<p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="#disclaimer">Disclaimer</a></p>
+<p>&copy; 2026 Eduvora. All rights reserved. This website provides general educational information about study skills and does not sell products or services.</p></div></footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Eduvora – Study Smarter","description":"Educational guide to study techniques, note-taking, planning and healthy study habits.","inLanguage":"en"}</script>
+</body></html>
